@@ -60,7 +60,7 @@ gem "rails", "~> 8.1.1"
 
 gem "sqlite3", "~> 2.1.0"
 
-gem "puma", "~> 6.6"
+gem "puma", "~> 7.1"
 gem "importmap-rails"
 gem "sprockets-rails"
 gem "bootsnap", require: false
