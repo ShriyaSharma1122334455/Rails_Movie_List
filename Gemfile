@@ -58,7 +58,7 @@ source "https://rubygems.org"
 ruby "3.2.4"
 gem "rails", "~> 8.1.1"
 
-gem "sqlite3", "~> 2.1.0"
+gem "sqlite3", "~> 2.8.1"
 
 gem "puma", "~> 6.6"
 gem "importmap-rails"
